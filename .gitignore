@@ -1,0 +1,50 @@
+# ===============================
+# ROOT LEVEL
+# ===============================
+node_modules/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===============================
+# FRONTEND (React / Vite)
+# ===============================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.*
+frontend/.vite/
+frontend/.cache/
+frontend/coverage/
+
+# ===============================
+# SERVICES (All Microservices)
+# ===============================
+services/*/node_modules/
+services/*/dist/
+services/*/build/
+services/*/.env
+services/*/.env.*
+services/*/coverage/
+services/*/uploads/
+
+# ===============================
+# TYPESCRIPT
+# ===============================
+*.tsbuildinfo
+
+# ===============================
+# DOCKER
+# ===============================
+docker-compose.override.yml
+
+# ===============================
+# DATABASE FILES
+# ===============================
+*.sqlite
+*.db

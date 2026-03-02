@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer components {
+  .sidebar-link {
+    @apply px-3 py-2 rounded-md text-gray-600 hover:bg-gray-100 transition;
+  }
+
+  .sidebar-link.active {
+    @apply bg-gray-900 text-white;
+  }
+}
